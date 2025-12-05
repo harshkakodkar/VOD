@@ -19,8 +19,8 @@ npm install
 Create a .env file in the root directory:
 
 PORT=4000
-MONGO_URI=your_mongodb_connection_url eg("mongodb://localhost:27017/vod")
-JWT_SECRET=your_generated_secret_key eg("6e4c1a7b9f0d2c3e8a9f1b7d4e6c2f8a1d3b7e9c4f1a8d6e9b2f4c7a3d8f1e2")
+MONGO_URI=your_mongodb_connection_url: eg("mongodb://localhost:27017/vod")
+JWT_SECRET=your_generated_secret_key :  eg("6e4c1a7b9f0d2c3e8a9f1b7d4e6c2f8a1d3b7e9c4f1a8d6e9b2f4c7a3d8f1e2")
 
 ✅ 4. Start the Server
 🔥 Development Mode (auto restart using nodemon)
@@ -103,7 +103,7 @@ http://localhost:4000/api/videos
 
 POST
 
-http://localhost:4000/api/videos/6931e65e4fedf6c610940255/watch
+http://localhost:4000/api/videos/:VideoId/watch
 
 
 Headers:
@@ -115,7 +115,7 @@ Authorization: Bearer <TOKEN>
 
 POST
 
-http://localhost:4000/api/users/6931deb44fedf6c610940251/subscribe
+http://localhost:4000/api/users/:usserId/subscribe
 
 
 Headers:
@@ -144,4 +144,4 @@ Example Body:
 
 POST
 
-http://localhost:4000/api/videos/6931e65e4fedf6c610940255/watch
+http://localhost:4000/api/videos/:videoId/watch
