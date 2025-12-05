@@ -115,7 +115,7 @@ Authorization: Bearer <TOKEN>
 
 POST
 
-http://localhost:4000/api/users/:usserId/subscribe
+http://localhost:4000/api/users/:userId/subscribe
 
 
 Headers:
